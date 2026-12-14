@@ -59,8 +59,8 @@ UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
 GIT_TOKEN = getenv("GIT_TOKEN", "0")
 
 # ======================================================
-SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/llNOBI_UPDATESll")
-SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/llNOBI_SUPPORTll")
+SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/lVAMPIRE_NETWORKl")
+SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/lVAMPIRE_NETWORKl")
 
 # ======================================================
 SPOTIFY_CLIENT_ID = getenv("SPOTIFY_CLIENT_ID", "1c21247d714244ddbb09925dac565aed")
